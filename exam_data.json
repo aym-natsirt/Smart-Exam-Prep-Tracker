@@ -1,0 +1,24 @@
+{
+    "math": {
+        "integ": {
+            "reviews": 1,
+            "confidence": [
+                2
+            ]
+        }
+    },
+    "integeral calculus": {
+        "quadratic": {
+            "reviews": 0,
+            "confidence": []
+        }
+    },
+    "english": {
+        "verb": {
+            "reviews": 1,
+            "confidence": [
+                2
+            ]
+        }
+    }
+}
